@@ -22,6 +22,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="pictures/film-night-still.webp">
+  <source type="image/avif" srcset="pictures/film-night.avif">
   <img src="pictures/film-night.webp" alt="A room in Antar. The film’s picture is cut into four pieces, one for each friend. The pieces line up as everyone gets ready, a countdown runs, and the film starts." width="100%">
 </picture>
 
@@ -32,6 +33,14 @@
 Open a room, pick a film and send your friends the invite. The film’s picture is cut into pieces, one for each of you. A piece stays dark until its owner is ready. When the last one falls into place, anyone can press play, and the film starts for everybody after a short countdown.
 
 Under each name you see when the film will end for that friend, in their own time zone.
+
+Your rooms stay in Antar, so the next film night is one click away.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/your-rooms-still.webp">
+  <source type="image/avif" srcset="pictures/your-rooms.avif">
+  <img src="pictures/your-rooms.webp" alt="The start of Antar with two rooms, Friday night and Sunday club. Behind them, light from a projector passes through glass and turns into colored clouds and stars." width="100%">
+</picture>
 
 <br>
 
